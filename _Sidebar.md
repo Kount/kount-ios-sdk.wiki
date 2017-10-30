@@ -8,5 +8,5 @@
 <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calling Collect</strong></a><br>
 <a href="https://github.com/Kount/kount-ios-sdk/wiki/Configure-a-Project-to-Link-with-SDK-Library">
 <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Configure a Project to Link with SDK Library</strong></a><br>
-<a href-"https://github.com/Kount/kount-ios-sdk/wiki/Error-Codes">
+<a href="https://github.com/Kount/kount-ios-sdk/wiki/Error-Codes">
 <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Error Codes</strong></a><br>

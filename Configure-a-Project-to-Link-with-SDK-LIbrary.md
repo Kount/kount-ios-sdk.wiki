@@ -14,4 +14,4 @@ In the project, perform the following:
 6.    Expand the desired folder if necessary to produce the full list.
 7.    Begin typing the name of the desired framework in the search field to filter the list.
 8.    When the desired framework appears in the list, select it, and then click Add.
-9.   Verify that the required framework was added, and then click Run.  
+9.    Verify that the required framework was added, and then click Run.  
